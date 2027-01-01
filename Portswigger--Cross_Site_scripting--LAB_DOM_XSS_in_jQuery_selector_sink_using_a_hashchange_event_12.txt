@@ -1,0 +1,7 @@
+### LAB: DOM XSS in jQuery selector sink using a hashchange event
+1. Go to the exploit server
+2. enter <iframe src="https://YOUR LAB URL/#" onload="this.src+='<img src=1 onerror=print()>'"></iframe> into the body
+3. Then store it
+4. View it to see how it is; It is working if it spams a print page
+5. Then deliver it to the victim
+

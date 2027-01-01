@@ -1,0 +1,11 @@
+### LAB: DOM XSS in document.write sink using source location.search
+1. Search for a a string of words
+2. Then CTRL+U to go to the developer tool
+3. Go to the SOURCE and search for document.write 
+4. Notice your search is in a img element 
+5. So the payload to get you out of it would be one to close it then to now run your payload
+6. The payload is "><img src=x onerror=alert(1)>; this would be inputted in the searchbox
+ADDITIONAL NOTE:
+1. Where our search to be in a <h1> the payload that would be inputted into the searchbox would be  <script>alert(1)</script>
+2. where our search to be in a <script> the payload to be inputted in the searchbox would be ';alert;//
+

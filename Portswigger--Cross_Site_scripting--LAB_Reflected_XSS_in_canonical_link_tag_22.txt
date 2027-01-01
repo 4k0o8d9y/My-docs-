@@ -1,0 +1,7 @@
+### LAB: Reflected XSS in canonical link tag
+1. Turn on the intercept while reloading the homepage
+2. In the GET / add ?' accesskey='x'% 0aonclick='alert(1)' // in front of it
+3. We wont' be using ?'+accesskey='x'+onclick='alert(1)'+x=' 
+4. This is because the + sign which represents spaces get transformed to %20 by the website and  are used to remove the syntax error caused by trailing quotes that doesn't cause it to run
+5. In plain terms the payload u enter in the request that gives a clear plain structure of your payload is the correct one
+

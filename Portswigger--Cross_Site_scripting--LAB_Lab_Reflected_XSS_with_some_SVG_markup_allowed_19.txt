@@ -1,0 +1,11 @@
+### LAB: Lab: Reflected XSS with some SVG markup allowed
+1. search for something in the search bar of the browser 
+2. Put on the intercept in burp suite then click search, then CTRL+R to send it to the repeater 
+3. In the Repeater, clear  what you serched for in the search parameter and replave it with <svg+onerror=alert(1)></svg>, CTRL+I to send it to the intruder 
+4. highlight onerror and click add$ for it; then go to XSS cheat sheet and copy events and paste it into the payload configuration then click start attack
+5. Let it scan and then look for the attribute with 200 response and use it to replace onerror 
+6. Now notice that just replacing onerror with the atrribute gotten(which is onbegin) won't solve the lab u need the <svg> as a standalone tag
+7. You will now look for which tag will be accepted that will contain the onbegin
+8.The tag i used is animateTranform along with others such as attributeName=x dur=1s
+9. Coming all together the payload to b inserted into the search bar of the lab site is <svg><animateTransform onbegin=alert(1) attributeName=x dur=1s></svg>
+

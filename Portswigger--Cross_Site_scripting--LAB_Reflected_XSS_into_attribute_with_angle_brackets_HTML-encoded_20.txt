@@ -1,0 +1,7 @@
+### LAB: Reflected XSS into attribute with angle brackets HTML-encoded
+1. In the search bar input “autofocus onfocus=alert(document.domain) x=”
+2. NOTE: 
+   1. Using <> in the search bar will not work here because they are blocked according to the lab 
+   2. In the case where <> is not accepted use “” as the first " is to break out of whatever attribute it is in 
+   3. the second “ used with x which is used as x=” is to break out of whatever tag the payload gets sent to
+

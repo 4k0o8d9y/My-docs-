@@ -1,0 +1,7 @@
+### LAB: DOM XSS in document.write sink using source location.search inside a select element
+1. Click a product and then go ahead to inspect the site 
+2. Notice the site has a check store of the select element
+3. Then go ahead to insert your own store by  adding a storeId of any string to the URL by inserting &    &storeId=buerfu4
+4. Then after that check if the storeid created displays on the site
+5.  As it does reflect go ahead to insert the payoad into the URL just after the storeId which is     "></select><img src=x onerror=alert(1)>
+

@@ -1,0 +1,9 @@
+### LAB: DOM XSS in innerHTML sink using source location.search
+1. Enter an alphanumeric string in to the searchbox
+2. Go to the developer tools and search for plausible sinks; the one here being innerHTML
+3. Insert a breakpoint by right clicking on the line of the code
+4. Then reload the page and checkout which of the innerHTML has the search 
+5. Look at it to see if it has Tags or Elements 
+6. Tags just get the payload <img src=x onerror=alert(1)> since it is an innerHTML
+7. Elements gets payloads that need to be broken out from  
+

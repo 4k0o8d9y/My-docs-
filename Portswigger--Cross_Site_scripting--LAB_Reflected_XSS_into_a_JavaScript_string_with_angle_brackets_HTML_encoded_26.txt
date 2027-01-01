@@ -1,0 +1,5 @@
+### LAB: Reflected XSS into a JavaScript string with angle brackets HTML encoded
+1. Write up a dummy comment, name, email and webiste that matches their corresponding requested format 
+2. Then turn on the intercept in burp suite and click the post comment in the browser to cature the request then send it to the repeater
+3. In the repeater, go to the area where the website is and modifie it to be http://?&apos;-alert(document.domain)-&apos; then highlight it and then click CTRL+U to URL encode it as the website would reject plain words 
+

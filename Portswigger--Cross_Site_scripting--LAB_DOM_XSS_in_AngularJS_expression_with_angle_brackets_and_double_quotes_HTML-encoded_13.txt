@@ -1,0 +1,6 @@
+### LAB: DOM XSS in AngularJS expression with angle brackets and double quotes HTML-encoded
+1. Input {{1+1}} to see if it would give 2 or not, to know the ng-app is active
+2. then go ahead to input {{constructor}} into the searchbox to see the function it brings up
+3. In practicality there would be a string before the constructor so as for it to run but portswigger gives $on as its own
+4. It is used as {{$on.constructor('alert()')()}}
+

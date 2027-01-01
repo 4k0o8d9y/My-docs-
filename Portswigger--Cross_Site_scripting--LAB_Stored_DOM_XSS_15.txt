@@ -1,0 +1,8 @@
+### LAB: Stored DOM XSS
+1. Comment on any blog with name and email
+2. Then inspect with developer tools and search for the     escape     in the search bar of the developer tool
+3. In one of the     escape     it would show that inputing <> tag into the comment converts it to another symbol
+4. Now test your payload     <><img src=x onerror=alert(1)>    in the comment box
+5. The      <>      is used as a dummy tag to fool that      escape      conversion so as for whatever tag is after it gets sent whole as it is 
+6. If it works this way; Enter the payload into the       namebox      not the      commentbox
+

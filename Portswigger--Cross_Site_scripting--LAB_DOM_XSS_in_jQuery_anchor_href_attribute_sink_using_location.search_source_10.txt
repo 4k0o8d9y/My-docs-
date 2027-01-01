@@ -1,0 +1,7 @@
+### LAB: DOM XSS in jQuery anchor href attribute sink using location.search source
+1. Click a product
+2. Enter the developer tools and search for key words like href 
+3. The one that shows  <a href="/feedback?returnPath=/post">  should be noted as it is the submit feedback link
+4. Click on the submit feedback link and then go to the URL and remove the /post after the returnPATH=     
+5. Then in place of /post put javascript:alert(document.cookie)
+

@@ -1,0 +1,23 @@
+### LAB: Reflected XSS into HTML context with most tags and attributes blocked
+1. Try the standard payload <img src=x onload=print()> so as to know if the site really blocks some tags which it does
+2. Once that is realized, turn the intercept on for any search in the lab and send the request to the intruder 
+3. Then clear the value of the search to <> and in the middle of that click add $ and go to XSS cheat sheet and copy tag to clipboard  
+4. Paste it in the payload configuration and start attack
+5. body and <> itself shows 200 which is okay so body is the tag to be used not the default <>
+6. Then to scan for the attribute now; turn the empty <> to <body%20=1>  then click add$ in front of the = 
+7. Go to the XSS cheat sheet and copy event to clipboard  then paste it in the payload configuration; then start attack 
+8. Note some of the attribute gotten will show 200 which is okay but not for this type of exploit that requires no user interaction 
+9. The valid attribute needed is onresize
+10. so go back to the lab exploit server and input the iframe payload <iframe src="https://YOUR-LAB-ID/?search=%22%3E%3Cbody%20onresize=print()%3E" onload=this.style.width='100px'> 
+11. Store it; view it(optional); deliver it to victim
+12. ADDITIONAL NOTE ON HOW TO READ URL ENCODING
+1. %20  - space
+2. %22  -  double quote "
+3. %27  -  single quote '
+4. %3C - <  less than
+5. %3E  -  >  greater than
+6. %2F  -  /  forward slash
+7. %3D -  = equal sign
+8. %3A  -  : colon 
+
+

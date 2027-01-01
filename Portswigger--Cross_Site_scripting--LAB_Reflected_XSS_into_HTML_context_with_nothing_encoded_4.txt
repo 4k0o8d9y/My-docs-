@@ -1,0 +1,7 @@
+### LAB: Reflected XSS into HTML context with nothing encoded
+1.Search for anything in the search box
+2.go to your http history in burp suite then search for what you searched for in the search box of the browser
+3.it would be in a html element like <p> or <h>
+4.Send it to the repeater using CTRL+R
+5.change what is in front the 'search=' to <script>alert(1)</script> 
+

@@ -1,0 +1,10 @@
+### LAB: Reflected DOM XSS
+1. Search for any alphanumeric string or string in the searchbbox
+2. Go to the developer tools with inspect and search for the sink it goes to which is         eval('var searchResultsObj = ' + this.responseText); 
+3. Next construct your payload to break out of that sink which is          "/}; alert(1); //    
+4. The    "    is for closing the JSON(Javascript Object String) string
+5. The     }   is for closig the JSON object
+6. The     ;    ends the statement
+7. the       alert(1)     runs the code as the payload being actually sent
+8. The     //    comments out everything that comes after it
+

