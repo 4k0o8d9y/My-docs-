@@ -1,0 +1,6 @@
+### LAB: Stored XSS into HTML context with nothing encoded
+1. Comment on a post and send it
+2. view it in your http history 
+3. Send it to the repeater
+4. Modify the comment you made in the request to <script>alert(1)</script>
+
